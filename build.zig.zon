@@ -1,0 +1,24 @@
+.{
+    .name = .wasm3_suspend,
+    .version = "0.0.0",
+    .fingerprint = 0xff83c92e9689fc2, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.14.1",
+    .dependencies = .{
+        .zig_wasm3 = .{
+            .url = "git+https://github.com/FabricatorZayac/zig-wasm3.git#b8a7d407970d1c78b442ad261b8310589408e155",
+            .hash = "zig_wasm3-0.0.0-VMKEKwOdAABnYu9Q0irFo6lq-qMU9rHECp5RuF5YDlx8",
+        },
+        .zigcoro = .{
+            .url = "git+https://github.com/FabricatorZayac/zigcoro.git#eddd7689ae9abb62222c31f5a30d073ecb5b9d48",
+            .hash = "zigcoro-0.0.0-_zKfQ6s_AQDPeHr7i-gjcpHNzhxPMI4jmIEyH161GXMK",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        // For example...
+        //"LICENSE",
+        //"README.md",
+    },
+}
